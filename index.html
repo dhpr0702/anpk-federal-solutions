@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ANPK Federal Solutions provides technology equipment, IT infrastructure, cybersecurity, cloud, software and government supply solutions.">
+  <title>ANPK Federal Solutions | Technology. Infrastructure. Security.</title>
+  <style>
+    :root{--navy:#0c1c32;--navy2:#132b49;--blue:#2d6da5;--sky:#dceaf6;--ink:#17283b;--muted:#627286;--line:#dce3eb;--paper:#f6f8fb;--white:#fff;--gold:#c5a66a;--radius:18px;--shadow:0 18px 55px rgba(12,28,50,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:var(--navy);color:#d9e5f2;font-size:12px;letter-spacing:.04em}.topbar .wrap{display:flex;justify-content:space-between;gap:18px;padding:9px 0}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(220,227,235,.8)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:43px;height:43px;border-radius:11px;background:var(--navy);display:grid;place-items:center;color:white;font-weight:850;letter-spacing:-.08em;font-size:18px;box-shadow:0 5px 16px #0c1c3230}.brandname{font-weight:850;letter-spacing:.045em;font-size:15px;color:var(--navy);line-height:1.15}.brandname small{display:block;font-size:9px;letter-spacing:.19em;color:var(--blue);margin-top:5px}
+    .links{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:650;color:#43556a}.links a:hover{color:var(--blue)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:9px;background:var(--blue);color:#fff;font-weight:750;font-size:13px;border:1px solid var(--blue);transition:.2s}.navcta:hover,.btn:hover{background:#205783;transform:translateY(-1px)}.btn.outline{background:transparent;color:white;border-color:#ffffff70}.btn.light{background:white;color:var(--navy);border-color:white}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(118deg,#09182b 0%,#102a48 58%,#17446b 100%);color:white;padding:92px 0 88px}.hero:before{content:"";position:absolute;width:650px;height:650px;border:1px solid #ffffff12;border-radius:50%;right:-140px;top:-300px;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff12;border-radius:50%;right:70px;bottom:-340px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#a9c8e4;text-transform:uppercase;letter-spacing:.17em;font-weight:800;font-size:10px}.eyebrow:before{content:"";width:26px;height:2px;background:var(--gold)}h1{font-size:clamp(39px,5vw,64px);line-height:1.06;letter-spacing:-.045em;margin:19px 0 20px;max-width:720px}.hero p{font-size:17px;color:#d0deeb;max-width:640px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.hero-card{background:linear-gradient(145deg,#ffffff17,#ffffff08);border:1px solid #ffffff28;border-radius:20px;padding:27px;box-shadow:0 24px 70px #0003}.hero-card h3{font-size:15px;margin:0 0 19px}.proof{display:grid;grid-template-columns:1fr 1fr;gap:12px}.proof div{background:#ffffff0d;border:1px solid #ffffff16;border-radius:12px;padding:15px}.proof strong{display:block;font-size:13px}.proof span{font-size:11px;color:#b9ccde}.hero-note{font-size:11px!important;color:#a9bfd3!important;margin:18px 0 0!important}
+    .trust{border-bottom:1px solid var(--line);background:#fff}.trust .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;flex-wrap:wrap}.trust strong{font-size:10px;letter-spacing:.15em;color:#7c8b9b;text-transform:uppercase}.trust span{font-size:12px;font-weight:750;color:#42566d}
+    section{padding:82px 0}.section-head{max-width:690px;margin-bottom:34px}.kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:850}.section-head h2{font-size:clamp(29px,3.3vw,42px);letter-spacing:-.035em;line-height:1.15;margin:10px 0 13px;color:var(--navy)}.section-head p{margin:0;color:var(--muted);font-size:15px}
+    .services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;min-height:245px;box-shadow:0 5px 22px #0c1c3206;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4d5e5}.icon{width:43px;height:43px;display:grid;place-items:center;background:#eaf2f9;color:var(--blue);border-radius:12px;margin-bottom:19px}.icon svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.card h3{margin:0 0 8px;color:var(--navy);font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.card ul{padding-left:17px;margin:13px 0 0;color:#506174;font-size:12px}.card li{margin:4px 0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.visual{background:linear-gradient(145deg,#0e2340,#1b4b74);border-radius:22px;padding:30px;color:#fff;min-height:350px;position:relative;overflow:hidden}.visual:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ffffff22;border-radius:50%;right:-80px;top:-100px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.visual h3{font-size:22px;max-width:280px;line-height:1.2;position:relative;z-index:1}.visual p{color:#c5d6e6;font-size:13px;max-width:310px;position:relative;z-index:1}.visual-list{position:relative;z-index:1;display:grid;gap:12px;margin-top:28px}.visual-list span{font-size:12px;color:#e0ebf5;display:flex;align-items:center;gap:10px}.dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+    .entity-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entity{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}.entity h3{color:var(--navy);margin:0 0 6px;font-size:18px}.entity .tag{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:850}.entity p{font-size:13px;color:var(--muted);margin:12px 0 0}.entity .pending{display:inline-block;margin-top:15px;padding:5px 9px;border-radius:6px;background:#f1f4f7;color:#687789;font-size:10px}
+    .process{background:var(--navy);color:#fff}.process .section-head h2{color:#fff}.process .section-head p{color:#b9c9d8}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{border-top:1px solid #ffffff35;padding-top:17px}.step b{font-size:11px;color:#8eb7d9;letter-spacing:.12em}.step h3{font-size:15px;margin:9px 0 5px}.step p{font-size:12px;color:#bdcbd9;margin:0}
+    .cta{background:#eaf1f7}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}.cta h2{font-size:34px;line-height:1.12;color:var(--navy);letter-spacing:-.03em;margin:8px 0}.cta p{font-size:14px;color:var(--muted);max-width:600px;margin:0}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}.contact-info h2{font-size:36px;line-height:1.1;color:var(--navy);margin:10px 0}.contact-info p{font-size:14px;color:var(--muted)}.contact-item{margin-top:20px;font-size:13px}.contact-item strong{display:block;color:var(--navy)}.form{border:1px solid var(--line);border-radius:18px;padding:25px;background:#fff;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:800;color:#40546a}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #d7e0e9;border-radius:8px;font:inherit;font-size:13px;color:var(--ink);background:#fbfcfe}.field textarea{min-height:105px;resize:vertical}.form small{display:block;color:#7a8999;font-size:10px;margin-top:12px}
+    footer{background:#081626;color:#d2deea;padding:38px 0 22px}.foot{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.foot .brandname{color:white}.foot p{max-width:390px;color:#9fb0c1;font-size:12px}.footlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;color:#c4d1dd}.copyright{border-top:1px solid #ffffff1a;margin-top:28px;padding-top:17px;color:#8194a7;font-size:10px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:900px){.links{display:none}.hero-grid,.split,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:35px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.visual{min-height:300px}.cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,1160px)}.topbar .wrap{justify-content:center}.topbar .wrap span:last-child{display:none}.nav{height:67px}.navcta{padding:10px 12px;font-size:11px}.hero{padding:65px 0}.hero p{font-size:15px}.hero-card{padding:20px}.trust .wrap{justify-content:center}.trust strong{width:100%;text-align:center}.cards,.entity-grid,.steps,.form-grid{grid-template-columns:1fr}.card{min-height:auto}.section{padding:62px 0}section{padding:62px 0}.contact-grid{gap:30px}.form{padding:18px}.foot{flex-direction:column}.cta h2{font-size:29px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>VETERAN-OWNED BUSINESS • GOVERNMENT & ENTERPRISE SOLUTIONS</span><span>Serving federal, state, local, education & tribal markets</span></div></div>
+  <header><nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="ANPK Federal Solutions home"><span class="brandmark">AN</span><span class="brandname">ANPK FEDERAL SOLUTIONS<small>TECHNOLOGY • INFRASTRUCTURE • SECURITY</small></span></a>
+    <div class="links"><a href="#services">Solutions</a><a href="#about">About</a><a href="#entities">Our Companies</a><a href="#partners">Partner With Us</a><a href="#contact">Contact</a></div>
+    <a class="navcta" href="#contact">Request a Quote&nbsp; ↗</a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">A responsive technology & supply partner</div>
+        <h1>Technology solutions.<br>Reliable delivery.<br>Mission-focused support.</h1>
+        <p>ANPK Federal Solutions brings together technology equipment, IT infrastructure, cybersecurity, cloud, software and supply capabilities to support public-sector missions.</p>
+        <div class="actions"><a class="btn" href="#services">Explore our capabilities&nbsp; →</a><a class="btn outline" href="#contact">Discuss an opportunity</a></div>
+      </div>
+      <aside class="hero-card"><h3>Integrated capabilities for public-sector needs</h3><div class="proof">
+        <div><strong>Technology Supply</strong><span>Hardware, devices & licenses</span></div>
+        <div><strong>IT Infrastructure</strong><span>Network, deployment & support</span></div>
+        <div><strong>Cybersecurity</strong><span>Risk, controls & remediation</span></div>
+        <div><strong>Digital Solutions</strong><span>Cloud, software & automation</span></div>
+      </div><p class="hero-note">A coordinated brand representing two separately registered business entities. Contracting is performed by the legal entity identified in each offer.</p></aside>
+    </div></section>
+
+    <div class="trust"><div class="wrap"><strong>Solutions across public-sector markets</strong><span>Federal Agencies</span><span>State & Local Government</span><span>Education</span><span>Tribal Organizations</span><span>Prime Contractors</span></div></div>
+
+    <section class="services" id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">What we do</div><h2>Capabilities built around your mission.</h2><p>From supplying technology products to supporting complex IT environments, our service areas are designed to help agencies source, deploy and maintain the tools they rely on.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>IT Equipment & Technology Supply</h3><p>Procurement and delivery of technology products for agency and enterprise environments.</p><ul><li>Laptops, desktops, monitors & peripherals</li><li>Servers, storage & backup equipment</li><li>Network devices, licenses & accessories</li></ul></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="8.5" y="14" width="7" height="7" rx="1"/><path d="M6.5 10v2h11V10M12 12v2"/></svg></div><h3>Network & IT Infrastructure</h3><p>Infrastructure planning and deployment support for reliable, secure technology environments.</p><ul><li>Switches, routers, firewalls & wireless</li><li>Network installation and configuration</li><li>Server deployment and migration support</li></ul></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Cybersecurity & Information Assurance</h3><p>Security-focused services to help organizations understand risk and strengthen controls.</p><ul><li>Risk and vulnerability assessment support</li><li>Security control documentation</li><li>Remediation planning and compliance support</li></ul></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.4-8A6 6 0 0 1 18 8a5 5 0 0 1 .5 10H7Z"/><path d="M12 11v8m-3-3 3 3 3-3"/></svg></div><h3>Cloud & Enterprise Solutions</h3><p>Cloud and productivity technology implementation, configuration and support.</p><ul><li>Cloud migration and backup support</li><li>Microsoft 365 and collaboration platforms</li><li>Identity, access and cloud security</li></ul></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></svg></div><h3>Software & Digital Solutions</h3><p>Application and workflow solutions that help modernize business processes.</p><ul><li>Custom applications and web development</li><li>Systems integration and databases</li><li>Automation, analytics and AI enablement</li></ul></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-7h6v7M8 10h.01M16 10h.01"/></svg></div><h3>Government Supply & Distribution</h3><p>Product sourcing and coordinated fulfillment for office, facility and technology needs.</p><ul><li>Office furniture and workstations</li><li>General supplies and equipment</li><li>Delivery, assembly and partner installation</li></ul></article>
+      </div>
+    </div></section>
+
+    <section id="about"><div class="wrap split">
+      <div><div class="section-head"><div class="kicker">About ANPK</div><h2>A practical partner for technology acquisition and delivery.</h2><p>ANPK Federal Solutions is a shared market-facing brand for two independently operated limited liability companies. We bring together complementary supply and technology capabilities to pursue suitable government and commercial requirements.</p></div>
+        <p style="font-size:13px;color:#526477">Our approach is straightforward: understand the requirement, identify compliant products or qualified delivery partners, communicate clearly, and support dependable execution. We pursue opportunities that align with the actual capabilities and qualifications of the contracting entity.</p>
+        <a class="btn" style="margin-top:16px" href="#entities">Meet our business entities →</a>
+      </div>
+      <div class="visual"><div class="eyebrow">How we support customers</div><h3>From requirement to delivery.</h3><p>Coordinated sourcing and service delivery, with a focus on clear communication and accountable execution.</p><div class="visual-list"><span><i class="dot"></i> Understand the requirement</span><span><i class="dot"></i> Source the right products and expertise</span><span><i class="dot"></i> Coordinate delivery and implementation</span><span><i class="dot"></i> Support the customer after delivery</span></div></div>
+    </div></section>
+
+    <section id="entities" style="background:var(--paper)"><div class="wrap"><div class="section-head"><div class="kicker">Business entities</div><h2>One brand. Two legal companies.</h2><p>Each solicitation, quote, purchase order and contract will identify the legal entity responsible for the work.</p></div>
+      <div class="entity-grid">
+        <article class="entity"><span class="tag">Technology & professional services</span><h3>ANPK LLC</h3><p>Technology services, cybersecurity, IT infrastructure, cloud, software, compliance and consulting opportunities, subject to the entity's verified registrations and delivery capabilities.</p><span class="pending">UEI / CAGE / NAICS details to be added after verification</span></article>
+        <article class="entity"><span class="tag">Equipment & supply distribution</span><h3>ANPK AND FAMILY LLC</h3><p>Computer and networking equipment, office furniture, general supplies, distribution and coordinated delivery or installation through qualified partners.</p><span class="pending">UEI / CAGE / NAICS details to be added after verification</span></article>
+      </div>
+    </div></section>
+
+    <section id="partners"><div class="wrap"><div class="section-head"><div class="kicker">Partner with us</div><h2>Build the right team for the requirement.</h2><p>We welcome conversations with manufacturers, authorized distributors, value-added resellers, managed service providers, installers, cloud specialists and other qualified subcontractors.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM8 7V4h8v3M4 12h16"/></svg></div><h3>Product suppliers</h3><p>Share product catalogs, public-sector pricing, distribution terms, warranty details and fulfillment capabilities.</p></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.2 2.4-5 6-5s6 1.8 6 5m0-4c3 0 5 1.3 5 4"/></svg></div><h3>Technical partners</h3><p>Connect with us on installation, engineering, cybersecurity, cloud, software and support requirements.</p></article>
+        <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM7 10h10M7 14h6"/></svg></div><h3>Prime contractors</h3><p>Discuss teaming and subcontracting opportunities where our verified capabilities fit the scope.</p></article>
+      </div>
+    </div></section>
+
+    <section class="process"><div class="wrap"><div class="section-head"><div class="kicker">Our approach</div><h2>Clear communication. Disciplined execution.</h2><p>We aim to make procurement and delivery straightforward for customers and partners.</p></div>
+      <div class="steps"><div class="step"><b>01 / DISCOVER</b><h3>Understand the need</h3><p>Review specifications, quantities, timelines and compliance requirements.</p></div><div class="step"><b>02 / ALIGN</b><h3>Confirm the solution</h3><p>Validate product fit, sourcing, qualifications and delivery responsibilities.</p></div><div class="step"><b>03 / EXECUTE</b><h3>Coordinate delivery</h3><p>Manage agreed procurement, logistics, installation or service work.</p></div><div class="step"><b>04 / SUPPORT</b><h3>Stay accountable</h3><p>Communicate status and address agreed post-delivery support needs.</p></div></div>
+    </div></section>
+
+    <section class="cta"><div class="wrap cta-inner"><div><div class="kicker">Have a requirement?</div><h2>Let's discuss the right solution.</h2><p>Send us your equipment list, statement of work, request for quote or teaming inquiry. We will review the details and respond through the contact information you provide.</p></div><a class="btn" href="#contact">Start a conversation&nbsp; →</a></div></section>
+
+    <section id="contact"><div class="wrap contact-grid">
+      <div class="contact-info"><div class="kicker">Contact</div><h2>Tell us what you need.</h2><p>For equipment requests, IT services, teaming discussions or supplier inquiries, use the form. Replace the placeholder contact details before publishing.</p>
+        <div class="contact-item"><strong>General inquiries</strong>info@anpkfederalsolutions.com</div>
+        <div class="contact-item"><strong>Contracting & quotes</strong>contracts@anpkfederalsolutions.com</div>
+        <div class="contact-item"><strong>Business location</strong>Rockwall, Texas · Serving customers nationwide</div>
+      </div>
+      <form class="form" id="inquiryForm"><div class="form-grid">
+        <div class="field"><label for="name">Name *</label><input id="name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="org">Organization</label><input id="org" name="organization" autocomplete="organization"></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="type">Inquiry type *</label><select id="type" name="type" required><option value="">Select an option</option><option>Equipment / product quote</option><option>IT or cybersecurity services</option><option>Cloud or software solution</option><option>Installation / technical support</option><option>Supplier or subcontractor partnership</option><option>Prime contractor teaming</option><option>Other</option></select></div>
+        <div class="field full"><label for="details">Project details *</label><textarea id="details" name="details" required placeholder="Describe the products, services, quantities, delivery location, due date or opportunity number. Please do not include sensitive or classified information."></textarea></div>
+        <div class="field full"><button class="btn" type="submit">Prepare inquiry email&nbsp; →</button></div>
+      </div><small>This prototype opens your email application with the inquiry details. A secure form-processing service and privacy notice must be configured before collecting submissions on a live website.</small></form>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><div class="foot"><div><a class="brand" href="#home"><span class="brandmark">AN</span><span class="brandname">ANPK FEDERAL SOLUTIONS<small>TECHNOLOGY • INFRASTRUCTURE • SECURITY</small></span></a><p>Veteran-owned technology and supply solutions for government and enterprise customers. A shared brand representing two separately registered business entities.</p></div><div class="footlinks"><a href="#services">Solutions</a><a href="#about">About</a><a href="#entities">Our Companies</a><a href="#partners">Partners</a><a href="#contact">Contact</a></div></div><div class="copyright"><span>© <span id="year"></span> ANPK Federal Solutions. All rights reserved.</span><span>ANPK Federal Solutions is a business brand, not a government agency or endorsement.</span></div></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('inquiryForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const d = new FormData(this);
+      const subject = encodeURIComponent('Website inquiry: ' + d.get('type'));
+      const body = encodeURIComponent(
+        'Name: ' + d.get('name') + '\\nOrganization: ' + d.get('organization') +
+        '\\nEmail: ' + d.get('email') + '\\nPhone: ' + d.get('phone') +
+        '\\nInquiry type: ' + d.get('type') + '\\n\\nProject details:\\n' + d.get('details')
+      );
+      window.location.href = 'mailto:info@anpkfederalsolutions.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
+</body>
+</html>
